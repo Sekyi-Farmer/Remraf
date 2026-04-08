@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>REMRAF WASHOKU - Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for hamburger icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Viewport for responsive design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+   <nav class="nav-menu">
+         <div class="logo">
+        <img src="images/IMG-20240610-WA0002.jpg" alt="Remraf Logo"  width="30"      class="logo">
+      <span class="Remraf Cuisine">Remraf Cuisine</span>
+    </div>
+    <button class="hamburger" id="hamburger">
+        <i class="fas fa-bars"></i>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li>  <a href="index.html">Home</a> </li>
+       <li> <a href="menu.html">Menu</a> </li>
+       <li> <a href="contact.html">Contact</a></li>
+    </ul>
+      
+</nav>
+   <h1>Our<br> Menu</h1>
+    <div class="headings">
+  <div class="offer"> <p>Here at Remraf Washoku we offer delicious dishes at affordable prices. Order anywhere, anytime!</p>
+</div> 
+    <!-- Starters Section -->
+    <h2>Starters</h2>
+        
+    <div class="food-container">
+        
+        <div class="food-card">
+            <img src="images/Kelewele.jpg" alt="Kelewele" width="300">
+           <div class="food-info">
+            <h3> Kelewele</h3>
+            <p> Fried spicy <br>
+             plantain with <br> 
+              a bold bold and<br>
+             tasty flavour</p>
+             <button onclick="selectedFood('Kelewele')"> 20-GHC</button>
+           </div>
+        </div>
+        <div class="food-card">
+            <img src="images/Spring Roll.jpg" alt="Spring Roll" width="200">
+          <div class="food-info">
+         <h3> Spring <br>Roll </h3>
+            <p> Crispy rolls filled <br>
+             with protein <br>
+              and vegatables</p>
+            <button onclick="selectedFood('Spring Roll')"> 15-GHC </button>
+        </div>
+            </div>
+        <div class="food-card">
+            <img src="images/1400x919-Gochujang-prawn-cocktails-721415d0-ecc5-4fc1-9d06-4a3e70837a25-0-1400x919.jpg" alt=" Gouchujang Prawn Cocktailse" width="200">
+            
+            <div class="food-info">
+              <h3> Gouchujang <br>Prawn <br>Cocktailse</h3>
+              <p>Prawn served with <br>
+              a rich,flavorul seafood </p>
+            <button onclick="selectedFood('Gouchujang Prawn Cocktailse')"> 35-GHC </button>
+            </div>
+        </div>
+        <div class="food-card">
+            <img src="images/1400x919-Air-fryer-Gobi-Manchurian-44-0383d08f-4012-48d5-8da2-5421b8ed4686-0-1400x919.jpg" alt=" Air-Fryer Gobi-Manchurian" width="200">
+             
+            <div class="food-info">
+              <h3> Air-Fryer<br> Gobi-<br>Manchurian</h3>
+              <p> A delicious blend <br>
+               of vegetables with a <br>
+               unique spicy taste</p>
+             <button onclick="selectedFood('Air-Fryer Gobi-Manchurian')"> 20-GHC </button>
+            </div>
+        </div>
+    </div>
+    
+
+    <hr>
+
+    <!-- Main Dish Section -->
+    <h2>Main Dishes</h2>
+    <div class="food-container">
+        <div class="food-card">
+            <img src="images/Jollof.jpg" alt="Jollof" width="200">
+            <div class="food-info">
+            <h3>Jollof</h3>
+            <p>Served with roasted <br>
+             chicken and fresh <br>
+             salad </p>
+            <button onclick="selectedFood('Jollof')"> 40-GHC </button>
+        </div>
+        </div>
+        <div class="food-card">
+             <img src="images/fufu.jpg" alt="Fufu" width="200">
+            <div class="food-info">
+            <h3>Fufu</h3>
+            <p> a soft,filling meal <br>
+             served with soup </p>
+            <button onclick="selectedFood('Fufu')"> 35-GHC </button>
+        </div>
+        </div>
+        <div class="food-card">
+            
+            <img src="images/waakye.jfif" alt=" Waakye" width="200">
+            <div class="food-info">
+            <h3> Waakye </h3>
+             <p>A flavorful mixture<br>
+             of rice and beans <br>
+             served with sides </p>
+
+            <button onclick="selectedFood('Waakye')"> 45-GHC </button>
+        </div>
+        </div>
+        <div class="food-card">
+            
+            <img src="images/banku.jfif" alt="Banku" width="200">
+            <div class="food-info">
+            <h3> Banku</h3>
+             <p>A soft and starchy <br>
+              meal served with <br>
+             soup or mild <br>
+             sauce </p>
+            <button onclick="selectedFood('Banku')"> 35-GHC </button>
+        </div>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- Desserts Section -->
+    <h2> Desserts </h2>
+    <div class="food-container">
+        <div class="food-card">
+             <img src="images/yoghurt.jpg" alt="Yoghurt " width="200">
+            <div class="food-info">
+             <h3>Yoghurt</h3>
+             <p> A creamy and <br>
+              refreshing dessert </p>
+            <button onclick="selectedFood('Yoghurt')"> 20-GHC </button>
+        </div>
+        </div>
+        <div class="food-card">
+            <img src="images/Belgian-Waffles-IMG_4979-CROPPED-500x500.jpg" alt="Waffle" width="200">
+           <div class="food-info">
+             <h3>Waffle</h3>
+             <p>A crunchy sweet <br>
+             dessert with a <br>
+             rich taste </p>
+            <button onclick="selectedFood('Waffle')"> 20-GHC </button>
+        </div>
+        </div>
+        <div class="food-card">
+             <img src="images/tea.jfif" alt=" Hot Beverage " width="200">
+            <div class="food-info">
+            <h3> Hot Beverage </h3>
+             <p> A creany hot <br>
+             drink to <br>
+             help you relax </p>
+            <button onclick="selectedFood('Hot Beverage')"> 15-GHC </button>
+        </div>
+        </div>
+        <div class="food-card">
+            
+            <img src="images/cake.webp" alt=" Cake" width="200">
+            <div class="food-info">
+            <h3>Cake</h3>
+           <p> Soft,moist and <br>
+             slightly sweet <br>
+              </p>
+            <button onclick="selectedFood('Cake')"> 40-GHC </button>
+        </div>
+       </div>   
+      </div>
+    </div>
+    
+     <script src="scripts.js"></script>  
+</body>
+
+</html>

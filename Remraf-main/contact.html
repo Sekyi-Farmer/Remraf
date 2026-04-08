@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>REMRAF WASHOKU - Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for hamburger icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Viewport for responsive design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+   <nav class="nav-home">
+         <div class="logo">
+        <img src="images/IMG-20240610-WA0002.jpg" alt="Remraf Logo"  width="30"      class="logo">
+      <span class="Remraf Cuisine">Remraf Cuisine</span>
+    </div>
+    <button class="hamburger" id="hamburger">
+        <i class="fas fa-bars"></i>
+    </button>
+   
+    <ul class="nav-links" id="navLinks">
+      <li>  <a href="index.html">Home</a> </li>
+       <li> <a href="menu.html">Menu</a> </li>
+       <li> <a href="contact.html">Contact</a></li>
+    </ul>
+      
+</nav>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <h1>Contact Us</h1>
+    <p class="contact-intro">
+      We’d love to hear from you. Reach out to us for reservations, orders, and inquiries.
+    </p>
+
+    <div class="contact-container">
+
+      <div class="contact-box">
+        <h2>Get in Touch</h2>
+        <p><img src="images/icons8-call-94.png" alt="Phone" width="30"><a href="tel: 0535696099"  onclick="showContactMessage('Calling Remraf Cuisine...')" >0535696099</a></p>
+        <p><img src="images/icons8-email-96.png" alt="Phone" width="30"> <a href="mailto:remrafwashoku@gmail.com" onclick="showContactMessage('Opening Email...')">remrafwashoku@gmail.com</a></p>
+        <p><img src="images/icons8-address-48.png" alt="Phone" width="30"> 123 Japanese Street, Accra</p>
+      </div>
+
+      <div class="contact-box">
+        <h2>Opening Hours</h2>
+        <p><strong>Monday - Friday:</strong> 7:00 am - 10:00 pm</p>
+        <p><strong>Weekends:</strong> 12:00 pm - 10:00 pm</p>
+        <p><strong>Holidays:</strong> 6:00 am - 1:00 pm</p>
+        <p><strong>Delivery Service:</strong> During working hours</p>
+      </div>
+
+      <div class="contact-box">
+        <h2>Follow Us</h2>
+        <div class="social-links">
+          <a href="https://instagram.com/remrafwashoku" target="_blank" onclick="showContactMessage('Opening Instagram...')">
+            <img src="images/icons8-instagram-logo-94.png" alt="instagram" width="30">
+          </a>
+          <a href="https://facebook.com/" target="_blank" onclick="showContactMessage('Opening Facebook...')">
+            <img src="images/facebook-logo-94.png" alt="facebook" width="30">
+          </a>
+          <a href="https://tiktok.com/@remrafwashoku" target="_blank" onclick="showContactMessage('Opening TikTok...')">
+            <img src="images/icons8-tiktok-48.png" alt="tiktok" width="30">
+          </a>
+          <a href="https://wa.me/23397865432" target="_blank" onclick="showContactMessage('OpeningS WhatsApp...')">
+            <img src="images/icons8-whatsapp-logo-94.png" alt="whatsapp" width="30">
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 Remraf Cuisine. All rights reserved.</p>
+  </footer>
+<script src="scripts.js"></script>
+</body>
+</html>
